@@ -3,7 +3,7 @@ import "./FranchiseOpportunity.css";
 
 const FranchiseOpportunity = () => {
   return (
-    {/*<section className="franchise-section">
+    <section className="franchise-section">
       <div className="franchise-container">
 
         <div className="franchise-left">
@@ -17,24 +17,24 @@ const FranchiseOpportunity = () => {
             ₹15–16 lakhs*
           </p>
 
-          <div className="franchise-stats-box">
+          <div className="franchise-box">
 
-            <div className="franchise-stat-card">
+            <div className="franchise-card">
               <h2>2,500+</h2>
               <span>Centers</span>
             </div>
 
-            <div className="franchise-stat-card">
+            <div className="franchise-card">
               <h2>600+</h2>
               <span>Cities</span>
             </div>
 
-            <div className="franchise-stat-card">
+            <div className="franchise-card">
               <h2>20+</h2>
               <span>Years of Legacy</span>
             </div>
 
-            <div className="franchise-stat-card">
+            <div className="franchise-card">
               <h2>20+</h2>
               <span>Million Student Enquire Now</span>
             </div>
@@ -83,7 +83,7 @@ const FranchiseOpportunity = () => {
 
       <div className="wave"></div>
 
-    </section>*/}
+    </section>
   );
 };
 
