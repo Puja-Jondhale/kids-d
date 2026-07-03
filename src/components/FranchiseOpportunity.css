@@ -1,0 +1,197 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.franchise-section{
+width:100%;
+min-height:100vh;
+background:#0b3d33; 
+position:relative;
+overflow:hidden;
+padding:90px 7%;
+}
+
+.franchise-section::before{
+content:"";
+position:absolute;
+top:-150px;
+right:-80px;
+width:420px;
+height:420px;
+background:#f7b733;
+border-radius:50%;
+}
+
+.franchise-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:60px;
+position:relative;
+z-index:2;
+}
+
+.franchise-left{
+flex:1;
+color:#fff;
+}
+
+.franchise-left h1{
+font-size:40px;
+font-weight:700;
+margin-bottom:25px;
+}
+
+.franchise-left h3{
+font-size:25px;
+margin-bottom:15px;
+}
+
+.franchise-left p{
+font-size:18px;
+line-height:30px;
+max-width:650px;
+margin-bottom:50px;
+}
+
+.franchise-box{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.franchise-card{
+background:rgba(255,255,255,.12);
+padding:30px 20px;
+border-radius:15px;
+text-align:center;
+backdrop-filter:blur(8px);
+}
+
+.franchise-card h2{
+font-size:25px;
+color:#fff;
+margin-bottom:10px;
+}
+
+.franchise-card span{
+font-size:18px;
+color:#fff;
+line-height:28px;
+}
+
+.enquiry-card{
+width:400px;
+background:#fff;
+padding:35px;
+border-radius:18px;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.enquiry-card h2{
+color:#0b3d33; 
+font-size:30px;
+margin-bottom:25px;
+}
+
+.enquiry-card form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.enquiry-card input{
+width:100%;
+padding:14px 14px;
+border:1px solid #ddd;
+border-radius:30px;
+font-size:16px;
+outline:none;
+}
+
+.row{
+display:flex;
+gap:10px;
+}
+
+.check{
+display:flex;
+align-items:flex-start;
+gap:10px;
+font-size:13px;
+line-height:20px;
+color:#666;
+}
+
+button{
+background:#0b3d33; 
+color:#fff;
+padding:14px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.wave{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+height:170px;
+background:#fff;
+border-radius:100% 100% 0 0;
+transform:scaleX(1.5);
+}
+
+@media(max-width:991px){
+
+.franchise-container{
+flex-direction:column;
+}
+
+.stats-box{
+grid-template-columns:repeat(2,1fr);
+}
+
+.enquiry-card{
+width:100%;
+max-width:420px;
+}
+
+.franchise-left h1{
+font-size:38px;
+}
+
+.franchise-left h3{
+font-size:26px;
+}
+
+}
+
+@media(max-width:576px){
+
+.stats-box{
+grid-template-columns:1fr;
+}
+
+.row{
+flex-direction:column;
+}
+
+.franchise-section{
+padding:60px 20px;
+}
+
+.franchise-left h1{
+font-size:32px;
+}
+
+.franchise-left h3{
+font-size:22px;
+}
+
+}
