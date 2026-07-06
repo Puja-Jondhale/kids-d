@@ -190,28 +190,34 @@
 
 .footer-col h3{
     font-size:22px;
+    text-align: left;
 }
 
 .footer-col p{
     font-size:15px;
+    text-align: left;
 }
 
 .footer-col ul li{
     font-size:15px;
+    text-align: left;
 }
 
 .footer-contact h4{
     font-size:20px;
+    text-align: left;
 }
 
 .footer-contact p{
     font-size:14px;
     gap:8px;
+    text-align: left;
 }
 
 .footer-contact svg{
     width:18px;
     height:18px;
+    text-align: left;
 }
 
 .copyright{

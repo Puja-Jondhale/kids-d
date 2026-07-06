@@ -138,9 +138,7 @@ const Header = () => {
                 </Link>
               </li>
 
-              <li className="nav-item">
-                Admissions
-              </li>
+             
 
               <li className="nav-item">
                 <Link to="/franchiseopportunity">
@@ -149,7 +147,10 @@ const Header = () => {
               </li>
 
               <li className="nav-item">
+                <Link to="/locateus">
                 Locate Us
+                </Link>
+                
               </li>
 
             </ul>
@@ -298,7 +299,6 @@ const Header = () => {
             </Link>
           </li>
 
-          <li>Admissions</li>
 
           <li>
             <Link
@@ -309,7 +309,14 @@ const Header = () => {
             </Link>
             </li>
 
-          <li>Locate Us</li>
+          <li>
+            <Link
+              to="/locateus"
+              onClick={() => setMenuOpen(false)}
+            >
+              Locate Us
+              </Link>
+          </li>
 
         </ul>
 

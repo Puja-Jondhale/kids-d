@@ -1,229 +1,422 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.playgroup-hero{
-    width:100%;
-    min-height:100vh;
+.playgroup-hero {
+  width: 100%;
+  min-height: 100vh;
 
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
-    background:url("/playgroup-bg.png") no-repeat center;
-    background-size:cover;
+  background: url("/playgroup-bg.png") no-repeat center;
+  background-size: cover;
 
-    padding:70px 8%;
-    overflow:hidden;
-    position:relative;
+  padding: 70px 8%;
+  overflow: hidden;
+  position: relative;
 }
 
 /* LEFT */
 
-.playgroup-left{
-    width:40%;
+.playgroup-left {
+  width: 40%;
 }
 
-.playgroup-left h1{
-    font-size:65px;
-    color:#0b3d33; 
-    font-weight:800;
-    margin-bottom:45px;
-    font-family:Arial, Helvetica, sans-serif;
+.playgroup-left h1 {
+  font-size: 65px;
+  color: #0b3d33;
+  font-weight: 800;
+  margin-bottom: 45px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-.butterfly{
-    width:70px;
-    margin-bottom:80px;
+.butterfly {
+  width: 70px;
+  margin-bottom: 80px;
 }
 
-.breadcrumb{
-    display:flex;
-    align-items:center;
-    gap:12px;
-    color:#777;
-    font-size:17px;
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #777;
+  font-size: 17px;
 }
 
-.breadcrumb span{
-    color:#bdbdbd;
+.breadcrumb span {
+  color: #bdbdbd;
 }
 
 /* RIGHT */
 
-.playgroup-right{
-    width:60%;
-    display:flex;
-    justify-content:center;
+.playgroup-right {
+  width: 60%;
+  display: flex;
+  justify-content: center;
 }
 
-.hero-image{
-    width:95%;
-    max-width:750px;
+.hero-image {
+  width: 95%;
+  max-width: 750px;
 }
 
 /* Responsive */
 
-@media(max-width:991px){
+@media(max-width:991px) {
 
-.playgroup-hero{
-    flex-direction:column;
-    text-align:center;
-    padding-top:140px;
+  .playgroup-hero {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 140px;
+  }
+
+  .playgroup-left {
+    width: 100%;
+  }
+
+  .playgroup-right {
+    width: 100%;
+    margin-top: 50px;
+  }
+
+  .playgroup-left h1 {
+    font-size: 48px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .breadcrumb {
+    justify-content: center;
+  }
+
 }
 
-.playgroup-left{
-    width:100%;
-}
-
-.playgroup-right{
-    width:100%;
-    margin-top:50px;
-}
-
-.playgroup-left h1{
-    font-size:48px;
-}
-
-.hero-image{
-    width:100%;
-}
-
-.breadcrumb{
-    justify-content:center;
-}
-
-}
-.playgroup-info{
-    width:100%;
-    max-width:1300px;
-    margin:auto;
-    padding:70px 50px;
-    background:#fff;
-    font-family:Arial, sans-serif;
-    color:#333;
+.playgroup-info {
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+  padding: 70px 50px;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  color: #333;
 }
 
 /* Age Card */
 
-.age-card{
+.age-card {
 
-    width:470px;
-    background:#f7efc7;
+  width: 470px;
+  background: #f7efc7;
 
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
-    padding:28px 35px;
-    border-radius:8px;
+  padding: 28px 35px;
+  border-radius: 8px;
 
-    box-shadow:0 6px 18px rgba(0,0,0,.12);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .12);
 
-    margin-bottom:45px;
+  margin-bottom: 45px;
 }
 
-.age-box h5{
-    font-size:20px;
-    color:#444;
-    margin-bottom:10px;
+.age-box h5 {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 10px;
 }
 
-.age-box h2{
-    font-size:30px;
-    color:#222;
-    font-weight:700;
+.age-box h2 {
+  font-size: 30px;
+  color: #222;
+  font-weight: 700;
 }
 
-.divider{
-    width:2px;
-    height:70px;
-    background:#999;
+.divider {
+  width: 2px;
+  height: 70px;
+  background: #999;
 }
 
 /* Paragraph */
 
-.note{
-    font-size:19px;
-    margin-bottom:30px;
+.note {
+  font-size: 19px;
+  margin-bottom: 30px;
 }
 
-.playgroup-info p{
+.playgroup-info p {
 
-    font-size:18px;
-    line-height:42px;
-    color:#444;
-    margin-bottom:22px;
+  font-size: 18px;
+  line-height: 42px;
+  color: #444;
+  margin-bottom: 22px;
 }
 
 /* Heading */
 
-.section-title{
+.section-title {
 
-    font-size:20px;
-    margin-top:60px;
-    margin-bottom:35px;
-    color:#222;
-    font-weight:700;
+  font-size: 20px;
+  margin-top: 60px;
+  margin-bottom: 35px;
+  color: #222;
+  font-weight: 700;
 }
 
 /* Columns */
 
-.three-column{
+.three-column {
 
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:60px;
-    margin-bottom:45px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  margin-bottom: 45px;
 }
 
-.three-column ul{
+.three-column ul {
 
-    list-style:square;
-    padding-left:22px;
+  list-style: square;
+  padding-left: 22px;
 }
 
-.three-column li{
+.three-column li {
 
-    font-size:18px;
-    margin-bottom:18px;
-    line-height:36px;
-    color:#444;
+  font-size: 18px;
+  margin-bottom: 18px;
+  line-height: 36px;
+  color: #444;
 }
 
 /* Responsive */
 
-@media(max-width:992px){
+@media(max-width:992px) {
 
-.age-card{
-    width:100%;
+  .age-card {
+    width: 100%;
+  }
+
+  .three-column {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .playgroup-info p {
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  .three-column li {
+    font-size: 18px;
+  }
+
+  .age-box h2 {
+    font-size: 26px;
+  }
+
 }
 
-.three-column{
-    grid-template-columns:1fr;
-    gap:20px;
+/* =========================================
+   Tablet (991px)
+========================================= */
+
+@media (max-width: 991px) {
+
+  .playgroup-hero {
+    min-height: auto;
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 30px 60px;
+  }
+
+  .playgroup-left,
+  .playgroup-right {
+    width: 100%;
+  }
+
+  .playgroup-left h1 {
+    font-size: 48px;
+    margin-bottom: 25px;
+  }
+
+  .breadcrumb {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  .playgroup-right {
+    margin-top: 20px;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .playgroup-info {
+    padding: 50px 30px;
+  }
+
+  .age-card {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 40px;
+  }
+
+  .three-column {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .playgroup-info p {
+    font-size: 17px;
+    line-height: 30px;
+  }
+
+  .three-column li {
+    font-size: 17px;
+    line-height: 30px;
+  }
 }
 
-.section-title{
-    font-size:30px;
+/* =========================================
+   Mobile (768px)
+========================================= */
+
+@media (max-width:768px) {
+
+  .playgroup-hero {
+    padding: 90px 20px 50px;
+    min-height: auto;
+  }
+
+  .playgroup-left h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+  }
+
+  .breadcrumb {
+    font-size: 15px;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .playgroup-info {
+    padding: 40px 20px;
+  }
+
+  .age-card {
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+    text-align: center;
+  }
+
+  .divider {
+    width: 100%;
+    height: 1px;
+  }
+
+  .age-box h5 {
+    font-size: 17px;
+  }
+
+  .age-box h2 {
+    font-size: 24px;
+  }
+
+  .note {
+    font-size: 16px;
+  }
+
+  .playgroup-info p {
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+  }
+
+  .three-column {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .three-column ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+  }
+
+  .three-column li {
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 10px;
+  }
+
 }
 
-.playgroup-info p{
-    font-size:18px;
-    line-height:30px;
+/* =========================================
+   Small Mobile (480px)
+========================================= */
+
+@media (max-width:480px) {
+  @media (max-width:768px) {
+
+
+    .playgroup-hero {
+      width: 100%;
+      padding: 80px 15px 40px;
+      overflow: hidden;
+    }
+
+    .playgroup-left,
+    .playgroup-right {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .hero-image {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+    }
+
+  }
+
+  @media(max-width:768px) {
+
+    .playgroup-container {
+
+      flex-direction: column;
+
+      padding: 90px 20px 50px;
+    }
+
+  }
 }
-
-.three-column li{
-    font-size:18px;
-}
-
-.age-box h2{
-    font-size:26px;
-}
-
-}
-
-
-

@@ -24,6 +24,7 @@ import Kindergarten from "./components/Kindergarten";
 import TeacherTrainingProgramme from "./components/TeacherTrainingProgramme";
 import DayCares from "./components/DayCares";
 import FranchiseOpportunity from "./components/FranchiseOpportunity";
+import LocateUs from "./components/LocateUs";
 import "./AppMain.css";
 
 function Home() {
@@ -61,6 +62,7 @@ function App() {
         <Route path="/teachertrainingprogramme" element={<TeacherTrainingProgramme/>}/>
         <Route path="/daycares" element={<DayCares/>}/>
         <Route path="/franchiseopportunity" element={<FranchiseOpportunity/>}/>
+        <Route path="/locateus" element={<LocateUs/>}/>
       </Routes>
 
       <Footer />

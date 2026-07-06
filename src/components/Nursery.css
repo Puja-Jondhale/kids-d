@@ -231,3 +231,203 @@ line-height:1.9;
 }
 
 }
+/* ==========================
+   Tablet (991px)
+========================== */
+
+@media (max-width:991px){
+
+/* Hero */
+
+.Nursery-hero{
+    min-height:auto;
+    flex-direction:column;
+    text-align:center;
+    padding:120px 30px 60px;
+}
+
+.Nursery-left,
+.Nursery-right{
+    width:100%;
+}
+
+.Nursery-left h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.breadcrumb{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.Nursery-right{
+    margin-top:30px;
+}
+
+.hero-image{
+    width:100%;
+    max-width:500px;
+}
+
+/* Section */
+
+.keyarea-section{
+    padding:60px 30px;
+}
+
+.age-card{
+    width:100%;
+    max-width:500px;
+    margin:0 auto 40px;
+}
+
+.keyarea-grid{
+    grid-template-columns:1fr;
+    gap:25px;
+}
+
+.three-column{
+    grid-template-columns:1fr;
+    gap:25px;
+}
+
+.keyarea-title,
+.section-title{
+    font-size:28px;
+}
+
+.keyarea-grid li,
+.three-column li{
+    font-size:17px;
+    line-height:30px;
+}
+
+}
+
+/* ==========================
+   Mobile (768px)
+========================== */
+
+@media (max-width:768px){
+
+.Nursery-hero{
+    padding:90px 20px 50px;
+}
+
+.Nursery-left h1{
+    font-size:36px;
+}
+
+.breadcrumb{
+    font-size:15px;
+    gap:8px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.hero-image{
+    width:100%;
+}
+
+.keyarea-section{
+    padding:40px 20px;
+}
+
+.age-card{
+    width:100%;
+    flex-direction:column;
+    text-align:center;
+    gap:20px;
+    padding:25px;
+}
+
+.age-box h5{
+    font-size:16px;
+}
+
+.age-box h2{
+    font-size:22px;
+}
+
+.divider{
+    width:100%;
+    height:1px;
+    margin:20px 0;
+}
+
+.keyarea-title,
+.section-title{
+    font-size:24px;
+    line-height:34px;
+}
+
+.keyarea-grid{
+    grid-template-columns:1fr;
+    gap:15px;
+}
+
+.three-column{
+    grid-template-columns:1fr;
+    gap:15px;
+}
+
+.keyarea-grid ul,
+.three-column ul{
+    padding-left:20px;
+}
+
+.keyarea-grid li,
+.three-column li{
+    font-size:16px;
+    line-height:28px;
+}
+
+}
+
+/* ==========================
+   Small Mobile (480px)
+========================== */
+
+@media (max-width:480px){
+
+.Nursery-hero{
+    padding:80px 15px 40px;
+}
+
+.Nursery-left h1{
+    font-size:30px;
+}
+
+.breadcrumb{
+    font-size:13px;
+}
+
+.keyarea-section{
+    padding:30px 15px;
+}
+
+.age-card{
+    padding:20px;
+}
+
+.age-box h5{
+    font-size:15px;
+}
+
+.age-box h2{
+    font-size:20px;
+}
+
+.keyarea-title,
+.section-title{
+    font-size:21px;
+}
+
+.keyarea-grid li,
+.three-column li{
+    font-size:15px;
+    line-height:26px;
+}
+
+}

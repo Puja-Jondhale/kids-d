@@ -288,3 +288,48 @@
   text-decoration: none;
   display: block;
 }
+
+.mobile-dropdown {
+  width: 100%;
+}
+
+.mobile-dropdown-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 25px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.mobile-submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #124f42;
+}
+
+.mobile-submenu li {
+  padding: 0 !important;
+  margin: 0 !important;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.mobile-submenu li a {
+  display: block;
+  padding: 14px 40px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.mobile-submenu li:last-child {
+  border-bottom: none;
+}
+
+.mobile-submenu li:hover {
+  background: rgba(255,255,255,.08);
+}
