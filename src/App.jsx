@@ -18,7 +18,7 @@ import Legacy from "./components/Legacy";
 import KidzeeAdvantages from "./components/KidzeeAdvantages";
 import VisionMission from "./components/VisionMission";
 import AwardsandRecognition from "./components/AwardsandRecognition";
-import Playgroup from "./components/PlayGroup";
+import Playgroup from "./components/Playgroup";
 import Nursery from "./components/Nursery";
 import Kindergarten from "./components/Kindergarten";
 import TeacherTrainingProgramme from "./components/TeacherTrainingProgramme";
@@ -53,16 +53,16 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/legacy" element={<Legacy />} />
         <Route path="/pentemind" element={<Pentemind />} />
-        <Route path="/kidzeeadvantage" element={<KidzeeAdvantages/>}/>
-        <Route path="/visionmission" element={<VisionMission/>}/>
-        <Route path="/awardsandrecognition" element={<AwardsandRecognition/>}/>
-        <Route path="/playgroup" element={<Playgroup/>}/>
-        <Route path="/nursery" element={<Nursery/>}/>
-        <Route path="/kindergarten" element={<Kindergarten/>}/>
-        <Route path="/teachertrainingprogramme" element={<TeacherTrainingProgramme/>}/>
-        <Route path="/daycares" element={<DayCares/>}/>
-        <Route path="/franchiseopportunity" element={<FranchiseOpportunity/>}/>
-        <Route path="/locateus" element={<LocateUs/>}/>
+        <Route path="/kidzeeadvantage" element={<KidzeeAdvantages />} />
+        <Route path="/visionmission" element={<VisionMission />} />
+        <Route path="/awardsandrecognition" element={<AwardsandRecognition />} />
+        <Route path="/playgroup" element={<Playgroup />} />
+        <Route path="/nursery" element={<Nursery />} />
+        <Route path="/kindergarten" element={<Kindergarten />} />
+        <Route path="/teachertrainingprogramme" element={<TeacherTrainingProgramme />} />
+        <Route path="/daycares" element={<DayCares />} />
+        <Route path="/franchiseopportunity" element={<FranchiseOpportunity />} />
+        <Route path="/locateus" element={<LocateUs />} />
       </Routes>
 
       <Footer />
